@@ -1,5 +1,18 @@
 # Contenidos
 * [Inicio][#]
+## Administración
+* [Consideraciones generales][#]
+### Instalación
+* [Requisitos previos][#]
+* [Deploy local][#]
+* [Uso de setuptools][#]
+### Configuración
+* [Configuraciones propias de Compose][#]
+* [Variables de entorno][#]
+* [Configuración de Gunicorn][#]
+* [Condiciones de inicialización][#]
+### Ejecución
+* [Ejecución local][#]
 ## Arquitectura
 ### Consideraciones generales
 * [Configuración][#]
@@ -13,20 +26,20 @@
 * [Estructura][#]
 ## Diseño
 ### Servidor Flask
-[API][#]
-[Usuarios][#]
-[Administradores][#]
-[Sesiones][#]
-[Sign In with Google][#]
-[Password Recovery][#]
-[Log de aplicación][#]
-[Log de eventos][#]
-[Estadísticas][#]
+* [API][#]
+* [Usuarios][#]
+* [Administradores][#]
+* [Sesiones][#]
+* [Sign In with Google][#]
+* [Password Recovery][#]
+* [Log de aplicación][#]
+* [Log de eventos][#]
+* [Estadísticas][#]
 ### Base de datos
-[Collection][#]
-[Tipos de documentos][#]
+* [Collection][#]
+* [Tipos de documentos][#]
 ### Especificación OpenAPI 3.0
-[Acceso a especificación][#]
-[Swagger-UI][#]
+* [Acceso a especificación][#]
+* [Swagger-UI][#]
 
-[#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/Home
+[#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Documentaci%C3%B3n-FIUBA-CloudSync
