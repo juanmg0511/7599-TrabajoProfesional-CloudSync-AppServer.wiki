@@ -42,4 +42,4 @@
 * [Acceso a especificación][#]
 * [Swagger-UI][#]
 
-[#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Documentaci%C3%B3n-FIUBA-CloudSync
+[#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Home
