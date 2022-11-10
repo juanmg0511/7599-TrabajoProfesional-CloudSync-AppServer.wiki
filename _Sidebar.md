@@ -1,5 +1,5 @@
 # Contenidos
-* [Inicio][#]
+* [Home][#]
 ## Administración
 * [Consideraciones generales][#]
 ### Instalación
