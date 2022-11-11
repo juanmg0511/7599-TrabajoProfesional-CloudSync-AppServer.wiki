@@ -1,7 +1,6 @@
 # Contenidos
 * [Home][#]
 ## Administración
-* [Consideraciones generales][#]
 ### Instalación
 * [Requisitos previos][#]
 * [Deploy local][#]
