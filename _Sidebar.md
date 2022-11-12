@@ -1,10 +1,10 @@
 # Contenidos
 * [Home][#]
 ## Administración
-### [Instalación][Administración:-Instalación]
-* [Requisitos previos][#]
-* [Deploy local][#]
-* [Uso de setuptools][#]
+### [Instalación][adm-in]
+* [Requisitos previos][adm-in-rp]
+* [Deploy local][adm-in-dl]
+* [Uso de setuptools][adm-in-st]
 ### Configuración
 * [Configuraciones propias de Compose][#]
 * [Variables de entorno][#]
@@ -42,6 +42,9 @@
 * [Swagger-UI][swagger-ui]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Home
-[Administración:-Instalación]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
+[adm-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
+[adm-in-rp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(requisitos-previos)
+[adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
+[adm-in-st]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(uso-de-setuptools)
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
