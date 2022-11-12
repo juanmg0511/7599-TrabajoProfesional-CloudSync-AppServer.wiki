@@ -1,7 +1,7 @@
 # Contenidos
 * [Home][#]
 ## Administración
-### [Instalación][#]
+### [Instalación][Administración:-Instalación]
 * [Requisitos previos][#]
 * [Deploy local][#]
 * [Uso de setuptools][#]
