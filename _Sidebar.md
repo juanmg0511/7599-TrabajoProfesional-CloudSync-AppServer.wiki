@@ -1,4 +1,4 @@
-# [Contenidos][#]
+# [Home][#]
 ## Administración
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
