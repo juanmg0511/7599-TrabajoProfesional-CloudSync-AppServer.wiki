@@ -1,5 +1,5 @@
 # [Home][#]
-## Administración
+## [Administración][adm]
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
