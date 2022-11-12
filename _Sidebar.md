@@ -42,6 +42,6 @@
 * [Swagger-UI][swagger-ui]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Home
-[Administración:-Instalación][Administración:-Instalación]
+[Administración:-Instalación]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
