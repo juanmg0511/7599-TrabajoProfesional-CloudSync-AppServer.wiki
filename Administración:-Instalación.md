@@ -1,1 +1,1 @@
-En esta sección se describen los requisitos previos y las acciones necesarias para generar una copia local del AuthServer. Adicionalmente, se explica cómo generar un ​_tarball_ con los archivos fuentes, para su distribución.
+En esta sección se describen los requisitos previos y las acciones necesarias para generar una copia local del AuthServer. Adicionalmente, se explica cómo generar un ​tarball con los archivos fuentes, para su distribución.
