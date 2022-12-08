@@ -20,7 +20,15 @@ En particular, se trata del envío de notificaciones por correo electrónico y d
 | PRUNE_INTERVAL_SESSIONS_SECONDS | 60 | aaa |
 | PRUNE_INTERVAL_RECOVERY_STATS_SECONDS | 120 | aaa |
 | STATS_DAYS_TO_KEEP | 30 | aaa |
-| aaa | aaa | aaa |
+| SENDMAIL_ACTIVE | "1" | aaa |
+| SENDMAIL_SERVER | "auth-server-mailhog" | aaa |
+| SENDMAIL_FROM | "do-not-reply@cloudsync.com" | aaa |
+| SENDMAIL_PORT | 1025 | aaa |
+| SENDMAIL_USERNAME | "*" | aaa |
+| SENDMAIL_PASSWORD | "*" | aaa |
+| SENDMAIL_USE_TLS | "0" | aaa |
+| SENDMAIL_USE_SSL | "0" | aaa |
+| SENDMAIL_BASE_URL | "http://127.0.0.1" | aaa |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
