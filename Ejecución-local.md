@@ -1,6 +1,6 @@
 Luego de completados los pasos de instalación y configuración, podrá procederse a levantar el ambiente. Para ello, se deberán ejecutar los siguientes dos comandos, desde el directorio en que se bajó el repositorio:
 
-`docker-compose build`
+`docker-compose build` 
 `docker-compose up`
 
 El primer comando generará el ambiente, por lo que la primera vez puede tardar aproximadamente unos 5 minutos mientras todas las imágenes y dependencias son bajadas de Internet. El segundo levantará el ambiente, dejándolo listo para recibir conexiones. El ​shell será ocupado por el output de ambos containers.
