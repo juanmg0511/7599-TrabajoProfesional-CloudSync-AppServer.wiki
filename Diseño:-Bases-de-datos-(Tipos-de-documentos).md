@@ -62,7 +62,47 @@ Los usuarios que poseen “​**login_service​**” en true no utilizan el cam
 
 ### RequestLog:Request
 ```
+{
+    "_id": "63924e5e5b10abfe67fa8fe8",
+    "log_type": "request",
+    "request_date": "2022-12-08T20:51:42.952862",
+    "request_id": "40a890cb-111b-4c29-838f-e0e40fc1b4d4",
+    "remote_ip": "181.84.174.15",
+    "host": "fiuba-qa-7599-cs-auth-server.herokuapp.com",
+    "api_version": "v1",
+    "method": "POST",
+    "path": "/api/v1/sessions",
+    "duration": "1.273995",
+    "headers": {
+        "Host": "fiuba-qa-7599-cs-auth-server.herokuapp.com",
+        "Connection": "close",
+        "X-Client-Id": "*",
+        "Content-Type": "application/json",
+        "User-Agent": "PostmanRuntime/7.29.2",
+        "Accept": "*/*",
+        "Cache-Control": "no-cache",
+        "Postman-Token": "4cfa934e-d49a-4395-a8e9-eae506eba53e",
+        "Accept-Encoding": "gzip, deflate, br",
+        "X-Request-Id": "40a890cb-111b-4c29-838f-e0e40fc1b4d4",
+        "X-Forwarded-For": "181.84.174.15",
+        "X-Forwarded-Proto": "https",
+        "X-Forwarded-Port": "443",
+        "Via": "1.1 vegur",
+        "Connect-Time": "0",
+        "X-Request-Start": "1670532701677",
+        "Total-Route-Time": "0",
+        "Content-Length": "61"
+    },
+    "args": {},
+    "data": {
+        "username": "juan0511",
+        "password": "*"
+    },
+    "response_status": "201 CREATED"
+}
 ```
+
+Como se observa, en caso de haber valores sensibles en los request, como "**X-Client-Id**" y "**password**", estos son *maskeados* antes de logearlos.
 
 ### RequestLog:Mail
 ```
