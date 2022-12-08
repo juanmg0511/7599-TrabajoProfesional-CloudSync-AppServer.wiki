@@ -63,8 +63,8 @@
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(estructura-del-proyecto)
 [arq-bd-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Base-de-datos-(estructura)
 [dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o
-[dsg-svr]: #
-[dsg-svr-api]: #
+[dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask
+[dsg-svr-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(API)
 [dsg-svr-usr]: #
 [dsg-svr-adm]: #
 [dsg-svr-ses]: #
