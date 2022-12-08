@@ -16,7 +16,7 @@
 * [Configuración][arq-cg-cfg]
 * [Continuous integration][arq-cg-ci]
 * [Ambiente de desarrollo][arq-cg-dev]
-### Servidor Flask[arq-svr]
+### [Servidor Flask][arq-svr]
 * [Testing][arq-svr-tst]
 * [Code coverage][arq-svr-cvg]
 * [Estructura del proyecto][arq-svr-str]
