@@ -5,7 +5,7 @@
 * [Deploy local][adm-in-dl]
 * [Uso de setuptools][adm-in-st]
 ### [Configuración][conf]
-* [Configuraciones propias de Compose][#]
+* [Configuraciones propias de Compose][adm-conf-cp]
 * [Variables de entorno][#]
 * [Configuración de Gunicorn][#]
 * [Condiciones de inicialización][#]
@@ -47,5 +47,6 @@
 [adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
 [adm-in-st]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(uso-de-setuptools)
 [conf]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Configuraci%C3%B3n
+[adm-conf-cp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuraciones-propias-de-Compose
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
