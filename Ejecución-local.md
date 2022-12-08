@@ -76,3 +76,7 @@ Para ejecutar las pruebas que vienen incluidas con la aplicación, pueden ejecut
 `docker ​exec​ -u root -it auth-server-flask bash -c ​"coverage report"`
 
 Esquemáticamente, a nivel ambiente, el resultado obtenido será:
+
+
+
+De esta forma, y con una configuración adecuada de puertos, podrían levantarse los tres servers de la solución en el mismo equipo, para realizar por ejemplo tareas de desarrollo.
