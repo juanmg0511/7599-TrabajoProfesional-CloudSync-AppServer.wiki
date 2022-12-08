@@ -1,5 +1,5 @@
 La API RESTful disponibilizada por el AuthServer fue codificada en Python 3 en su totalidad, por lo que también utiliza las facilidades de Flask y muchos de los módulos adicionales que existen para dicho ​*micro framework*.
-​
+
 En la siguiente tabla se presenta una lista de los paquetes más importantes utilizados por el AuthServer:
 
 | Nombre | Versión utilizada | Propósito |
@@ -18,4 +18,12 @@ Asimismo, se destaca el uso los siguientes paquetes, no pertenecientes a Flask:
 
 | Nombre | Versión utilizada | Propósito |
 | --- | --- | --- |
-| aaa | aaa | aaa |
+| APScheduler | 3.6.3 | Ejecución de las tareas programadas lanzadas por el servidor. |
+| coverage | 5.1 | Permite calcular el porcentaje de cobertura de código de los test unitarios y de integración. |
+| coveralls | 2.0.0 | Integración con la plataforma coveralls. |
+| gunicorn | 20.0.4 | Servidor web. |
+| passlib | 1.7.2 | Hashing​ de contraseñas. |
+| password-validator | 1.0 | Implementación de política​ de contraseñas. |
+| python-usernames | 0.3.1 | Validación de nombres de usuario. |
+| Validators | 0.19.0 | Validación de input de usuario. |
+| google-auth | 1.16.0 | Integración de Sign In with Google. |
