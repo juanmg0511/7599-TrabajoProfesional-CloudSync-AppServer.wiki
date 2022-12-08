@@ -14,21 +14,21 @@ En particular, se trata del envío de notificaciones por correo electrónico y d
 | GUNICORN_WORKERS | 4 | Cantidad de workers a utilizar por Gunicorn para ejecutar las tareas. |
 | APP_PORT | 8000 | El puerto que utilizará Gunicorn en el container donde ejecuta. |
 | APP_SERVER_API_KEY | ef00a570-7cfc-4638-8cad-d085fd98b6e3 | La clave que protege la API. |
-| SESSION_LENGTH_USER_MINUTES | 120 | aaa |
-| SESSION_LENGTH_ADMIN_MINUTES | 10 | aaa |
-| RECOVERY_LENGTH_MINUTES | 7200 | aaa |
-| PRUNE_INTERVAL_SESSIONS_SECONDS | 60 | aaa |
-| PRUNE_INTERVAL_RECOVERY_STATS_SECONDS | 120 | aaa |
-| STATS_DAYS_TO_KEEP | 30 | aaa |
-| SENDMAIL_ACTIVE | "1" | aaa |
-| SENDMAIL_SERVER | "auth-server-mailhog" | aaa |
-| SENDMAIL_FROM | "do-not-reply@cloudsync.com" | aaa |
-| SENDMAIL_PORT | 1025 | aaa |
-| SENDMAIL_USERNAME | "*" | aaa |
-| SENDMAIL_PASSWORD | "*" | aaa |
-| SENDMAIL_USE_TLS | "0" | aaa |
-| SENDMAIL_USE_SSL | "0" | aaa |
-| SENDMAIL_BASE_URL | "http://127.0.0.1" | aaa |
+| SESSION_LENGTH_USER_MINUTES | 120 | El tiempo de duración en minutos de un delta de sesión de usuario. |
+| SESSION_LENGTH_ADMIN_MINUTES | 10 | El tiempo de duración en minutos de un delta de sesión de administrador. |
+| RECOVERY_LENGTH_MINUTES | 7200 | El tiempo de validez en minutos de un pedido de recuperación de contraseña. |
+| PRUNE_INTERVAL_SESSIONS_SECONDS | 60 | El intervalo de tiempo en segundos entre ejecuciones de la tarea programada que limpia sesiones vencidas. |
+| PRUNE_INTERVAL_RECOVERY_STATS_SECONDS | 120 | El intervalo de tiempo en segundos entre ejecuciones de la tarea programada que limpia pedidos de recuperación de contraseña vencidas y registros estadísticas viejos. |
+| STATS_DAYS_TO_KEEP | 30 | La cantidad de días de registros de estadísticas históricos a mantener. |
+| SENDMAIL_ACTIVE | "1" | Utilizar la funcionalidad de envío de correos de recuperación de contraseña. |
+| SENDMAIL_SERVER | "auth-server-mailhog" | Ruta del servidor SMTP. |
+| SENDMAIL_FROM | "do-not-reply@cloudsync.com" | Dirección de envío de los correos de recuperación de contraseña. |
+| SENDMAIL_PORT | 1025 | Puerto utilizado por el servidor SMTP. |
+| SENDMAIL_USERNAME | "*" | Usuario para el servidor SMTP. |
+| SENDMAIL_PASSWORD | "*" | Contraseña para el servidor SMTP. |
+| SENDMAIL_USE_TLS | "0" | Define si utilizar TLS en el servidor SMTP. |
+| SENDMAIL_USE_SSL | "0" | Define si utilizar SSL en el servidor SMTP. |
+| SENDMAIL_BASE_URL | "http://127.0.0.1" | URL de base en los links del mail de recuperación de contraseña. |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
@@ -36,5 +36,4 @@ En particular, se trata del envío de notificaciones por correo electrónico y d
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
-| aaa | aaa | aaa |
-
+| GOOGLE_CLIENT_ID | * | Client ID de Google, utilizado en la funcionalidad de <em>Sign in with Google</em>. |
