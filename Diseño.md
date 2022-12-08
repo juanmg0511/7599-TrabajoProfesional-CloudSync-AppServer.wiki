@@ -1,0 +1,1 @@
+En esta sección se expone el diseño del AuthServer. Se utilizará una sub-sección para hacer comentarios sobre cada componente de la solución. Se incluye adicionalmente accesos a la especificación de la API provista por el servidor.
