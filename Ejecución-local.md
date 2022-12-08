@@ -77,6 +77,6 @@ Para ejecutar las pruebas que vienen incluidas con la aplicación, pueden ejecut
 
 Esquemáticamente, a nivel ambiente, el resultado obtenido será:
 
-
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/docs/CloudSync.AuthServer.v1.00.docker.diagram.drawio.png "Esquema ambiente de desarrollo")
 
 De esta forma, y con una configuración adecuada de puertos, podrían levantarse los tres servers de la solución en el mismo equipo, para realizar por ejemplo tareas de desarrollo.
