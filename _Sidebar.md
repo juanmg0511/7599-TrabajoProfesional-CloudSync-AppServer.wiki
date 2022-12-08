@@ -55,7 +55,7 @@
 [arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura
 [arq-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales
 [arq-cg-cfg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(configuraci%C3%B3n)
-[arq-cg-ci]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(ambiente-de-desarrollo)
+[arq-cg-ci]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(continuous-integration)
 [arq-cg-dev]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(ambiente-de-desarrollo)
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
