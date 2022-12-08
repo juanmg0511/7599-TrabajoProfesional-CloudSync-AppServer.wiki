@@ -11,7 +11,7 @@
 * [Condiciones de inicialización][adm-conf-in]
 ### Ejecución
 * [Ejecución local][adm-ej-el]
-## Arquitectura[arq]
+## [Arquitectura][arq]
 ### Consideraciones generales
 * [Configuración][#]
 * [Continuous integration][#]
