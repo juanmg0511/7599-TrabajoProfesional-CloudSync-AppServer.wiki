@@ -47,11 +47,11 @@
 [adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
 [adm-in-st]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(uso-de-setuptools)
 [conf]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administraci%C3%B3n:-Configuraci%C3%B3n
-[adm-conf-cp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuración:-Configuraciones-propias-de-Compose
-[adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuración:-Variables-de-entorno
-[adm-conf-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuración:-Configuraci%C3%B3n-de-Gunicorn
-[adm-conf-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuraci%C3%B3n:-Condiciones-de-inicializaci%C3%B3n
-[adm-ej-el]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Ejecuci%C3%B3n:-Ejecuci%C3%B3n-local
+[adm-conf-cp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Configuración-(configuraciones-propias-de-Compose)
+[adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Configuración-(variables-de-entorno)
+[adm-conf-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Configuración-(configuración-de-Gunicorn)
+[adm-conf-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Configuración-(condiciones-de-inicialización)
+[adm-ej-el]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Ejecución-(ejecución-local)
 [arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura
 [arq-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
