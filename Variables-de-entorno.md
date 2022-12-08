@@ -2,10 +2,9 @@ Estas configuraciones se realizarán sobre el siguiente archivo, localizado en e
 
 `docker-compose.yml`
 
-En la tabla expuesta a continuación pueden consultarse todos los valores configurables. Los resaltados en amarillo no tienen valor asignado por default, por lo que se recomienda completarlos. En caso de que esto no se hiciera, el sistema mostrará los ​WARNINGS correspondientes en los logs y no podrá utilizarse la funcionalidad asociada.
+En la tabla expuesta a continuación pueden consultarse todos los valores configurables. Los resaltados en negrita no tienen valor asignado por default, por lo que se recomienda completarlos. En caso de que esto no se hiciera, el sistema mostrará los ​WARNINGS correspondientes en los logs y no podrá utilizarse la funcionalidad asociada.
 
-En particular, se trata del envío de notificaciones por correo electrónico y de la integración de Sign In with Google:
-- Si se activa el envío de correos utilizando ​SENDMAIL_ACTIVE​, pero no son correctos los datos asociados, el envío de correos producirá una excepción que será logueada por el sistema.
+En particular, se trata de la integración de Sign In with Google:
 - Si el client ID de Google no es correcto o está vacío, el login de usuarios que utilicen el servicio de Sign In with Google siempre devolverá código 401.
 
 | Clave | Valor default | Descripción |
@@ -29,11 +28,16 @@ En particular, se trata del envío de notificaciones por correo electrónico y d
 | SENDMAIL_USE_TLS | "0" | Define si utilizar TLS en el servidor SMTP. |
 | SENDMAIL_USE_SSL | "0" | Define si utilizar SSL en el servidor SMTP. |
 | SENDMAIL_BASE_URL | "http://127.0.0.1" | URL de base en los links del mail de recuperación de contraseña. |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| GOOGLE_CLIENT_ID | * | Client ID de Google, utilizado en la funcionalidad de <em>Sign in with Google</em>. |
+| USERNAME_MAX_LENGTH | 64 | Longitud maxima para nombres de usuarios. |
+| PASSWORD_POLICY_MIN | 5 | Política de contraseñas: Caracteres mínimos. |
+| PASSWORD_POLICY_MAX | 256 | Política de contraseñas: Caracteres máximos. |
+| PASSWORD_POLICY_DIGITS | "False" | Política de contraseñas: Debe contener números. |
+| PASSWORD_POLICY_LETTERS | "False" | Política de contraseñas: Debe contener letras. |
+| PASSWORD_POLICY_LOWERCASE | "False" | Política de contraseñas: Debe contener letras minúsculas. |
+| PASSWORD_POLICY_UPPERCASE | "False" | Política de contraseñas: Debe contener letras mayúsculas. |
+| PASSWORD_POLICY_SYMBOLS | "False" | Política de contraseñas: Debe contener símbolos. |
+| AVATAR_MAX_WIDTH | 256 | Dimensiones para las imágenes de avatar: Ancho, en píxeles. |
+| AVATAR_MAX_HEIGHT | 256 | Dimensiones para las imágenes de avatar: Alto, en píxeles. |
+| AVATAR_MAX_SIZE | 524288 | Dimensiones para las imágenes de avatar: Tamaño, en bytes. |
+| PAGE_MAX_SIZE | 100 | Tamaño máximo de pagina para la devolución de resultados. |
+| <b>GOOGLE_CLIENT_ID</b> | "*" | Client ID de Google, utilizado en la funcionalidad de <em>Sign in with Google</em>. |
