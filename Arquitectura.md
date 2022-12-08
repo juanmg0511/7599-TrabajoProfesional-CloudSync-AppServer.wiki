@@ -1,1 +1,1 @@
-s
+En esta sección se describe la arquitectura del AuthServer, tomando como base el ​deploy en el ambiente productivo, hosteado en Heroku.
