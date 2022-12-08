@@ -30,6 +30,7 @@
 * [Sesiones][dsg-svr-ses]
 * [Sign In with Google][dsg-svr-ggl]
 * [Password Recovery][dsg-svr-pwd]
+* [Scheduled Tasks][dsg-svr-tsk]
 * [Log de aplicación][dsg-svr-log]
 * [Log de eventos][dsg-svr-log2]
 * [Estadísticas][dsg-svr-sta]
@@ -70,6 +71,7 @@
 [dsg-svr-ses]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Sesiones)
 [dsg-svr-ggl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Sign-In-with-Google)
 [dsg-svr-pwd]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Password-Recovery)
+[dsg-svr-tsk]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Scheduled-tasks)
 [dsg-svr-log]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-aplicaci%C3%B3n)
 [dsg-svr-log2]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-eventos)
 [dsg-svr-sta]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Estad%C3%ADsticas)
