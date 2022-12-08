@@ -1,4 +1,4 @@
-En su despliegue en la nube, el proyecto está configurado con Continuous Integration y Continuous Deploy, mediante el uso de la herramienta ​__Travis CI​__.
+En su despliegue en la nube, el proyecto está configurado con Continuous Integration y Continuous Deploy, mediante el uso de la herramienta ​**Travis CI**.
 
 Dicha plataforma es la encargada de realizar la ejecución de pruebas, subir la imagen dockerizada del proyecto a docker.io y hacer el ​deploy a Heroku, para los dos ambientes disponibles, staging y producción.
 
