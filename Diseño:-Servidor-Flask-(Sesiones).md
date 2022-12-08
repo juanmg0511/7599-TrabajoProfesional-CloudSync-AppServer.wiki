@@ -15,7 +15,7 @@ Un objeto de sesión tiene la forma:
 
 Como se puede observar, la información de sesión comprende el nombre de usuario, su nivel de permisos (user o admin), un ​token y las fechas de expiración y creación. Al momento de crear una sesión (​login​), esta información es pasada al cliente.
 
-Se eligió para los ​token de sesión utilizar un token de tipo JWT. El secret se puede configurar en el servidor mediante una variable de entorno, y se aclara que el token se configura sin vencimiento, dado que esta funcionalidad es chequeada por el server, debido al uso de sesiones del tipo *stateful*.
+Se eligió para los ​token de sesión utilizar el estándar JWT. El secret se puede configurar en el servidor mediante una variable de entorno, y se aclara que el token se configura sin vencimiento, dado que esta funcionalidad es chequeada por el server, debido al uso de sesiones del tipo *stateful*.
 
 El tiempo de validez de la sesión está definido por un delta parametrizable, según el tipo de usuario. Al hacer ​login​, se asigna a la sesión un tiempo de validez de un delta, que es refrescado en un delta cada vez que la sesión es chequeada. Si el usuario no registra actividad y el tiempo de expiración vence, la sesión queda inhabilitada y se debe hacer login nuevamente, generando una nueva sesión.
 
