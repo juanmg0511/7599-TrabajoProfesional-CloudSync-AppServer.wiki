@@ -75,5 +75,3 @@ La información reportada es, vista mediante un ejemplo:
 ```
 
 Estos datos pueden utilizarse, por ejemplo, para consultar la cantidad de usuarios registrados, o graficar la evolución de los parámetros reportados en un intervalo dado de tiempo.
-
-Los detalles de su funcionamiento se encuentran descritos en la documentación disponible en Swagger.
