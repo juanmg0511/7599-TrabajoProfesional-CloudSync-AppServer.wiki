@@ -8,7 +8,7 @@
 * [Configuraciones propias de Compose][adm-conf-cp]
 * [Variables de entorno][adm-conf-ve]
 * [Configuración de Gunicorn][adm-conf-cg]
-* [Condiciones de inicialización][#]
+* [Condiciones de inicialización][adm-conf-in]
 ### Ejecución
 * [Ejecución local][#]
 ## Arquitectura
@@ -50,5 +50,6 @@
 [adm-conf-cp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuraciones-propias-de-Compose
 [adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Variables-de-entorno
 [adm-conf-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuraci%C3%B3n-de-Gunicorn
+[adm-conf-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Condiciones-de-inicializaci%C3%B3n
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
