@@ -13,7 +13,7 @@
 * [Ejecución local][adm-ej-el]
 ## [Arquitectura][arq]
 ### [Consideraciones generales][arq-cg]
-* [Configuración][#]
+* [Configuración][arq-cg-cfq]
 * [Continuous integration][#]
 * [Ambiente de desarrollo][#]
 ### Servidor Flask
@@ -54,5 +54,6 @@
 [adm-ej-el]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Administración:-Ejecución-(ejecución-local)
 [arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura
 [arq-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales
+[arq-cg-cfq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(configuraci%C3%B3n)
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
