@@ -20,7 +20,7 @@
 * [Testing][arq-svr-tst]
 * [Code coverage][arq-svr-cvg]
 * [Estructura del proyecto][arq-svr-str]
-### Base de datos
+### Bases de datos
 * [Estructura][arq-bd-str]
 ## Diseño
 ### Servidor Flask
@@ -33,8 +33,8 @@
 * [Log de aplicación][#]
 * [Log de eventos][#]
 * [Estadísticas][#]
-### Base de datos
-* [Collection][#]
+### Bases de datos
+* [Collections][#]
 * [Tipos de documentos][#]
 ### Especificación OpenAPI 3.0
 * [Acceso a especificación][open-api]
