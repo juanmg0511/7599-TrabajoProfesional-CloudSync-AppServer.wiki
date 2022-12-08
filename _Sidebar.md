@@ -11,7 +11,7 @@
 * [Condiciones de inicialización][adm-conf-in]
 ### Ejecución
 * [Ejecución local][adm-ej-el]
-## Arquitectura
+## Arquitectura[arq]
 ### Consideraciones generales
 * [Configuración][#]
 * [Continuous integration][#]
@@ -52,5 +52,6 @@
 [adm-conf-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuración:-Configuraci%C3%B3n-de-Gunicorn
 [adm-conf-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Configuraci%C3%B3n:-Condiciones-de-inicializaci%C3%B3n
 [adm-ej-el]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Ejecuci%C3%B3n:-Ejecuci%C3%B3n-local
+[arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
