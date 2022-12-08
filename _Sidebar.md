@@ -16,10 +16,10 @@
 * [Configuración][arq-cg-cfg]
 * [Continuous integration][arq-cg-ci]
 * [Ambiente de desarrollo][arq-cg-dev]
-### Servidor Flask
-* [Testing][#]
-* [Code coverage][#]
-* [Estructura del proyecto][#]
+### Servidor Flask[arq-svr]
+* [Testing][arq-svr-tst]
+* [Code coverage][arq-svr-cvg]
+* [Estructura del proyecto][arq-svr-str]
 ### Base de datos
 * [Estructura][#]
 ## Diseño
@@ -57,5 +57,9 @@
 [arq-cg-cfg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(configuraci%C3%B3n)
 [arq-cg-ci]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(continuous-integration)
 [arq-cg-dev]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Consideraciones-generales-(ambiente-de-desarrollo)
+[arq-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask
+[arq-svr-tst]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(testing)
+[arq-svr-cvg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(code-coverage)
+[arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(estructura-del-proyecto)
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
