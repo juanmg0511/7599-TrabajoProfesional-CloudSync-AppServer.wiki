@@ -10,21 +10,22 @@ Las variables en ​docker-compose.yml ​que controlan estos valores son:
 
 | Clave | Valor default | Descripción |
 | --- | --- | --- |
-| MONGODB_DATABASE | debug | El nivel de log a usar por Gunicorn: "debug", "info", "warning", "error", "critical". |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-| aaa | aaa | aaa |
-
-
-
-
+| MONGODB_DATABASE | "auth-server-db" | El nombre de la base de datos a la que se conectará el frontend. |
+| MONGODB_LOG_DATABASE | "auth-server-log" | El nombre de la base de datos de log a la que se conectará el frontend. |
+| MONGODB_USERNAME | "authserveruser" | Usuario que utilizará el frontend para conectarse a la base de datos. |
+| MONGODB_PASSWORD | "123456" |  Contraseña a utilizar por el frontend para conectarse a la base de datos. |
+| MONGODB_HOSTNAME | "auth-server-mongodb:27017" | Hostname y puerto a utilizar por el frontend para conectarse a la base de datos. |
+| MONGODB_SSL | "false" | Configura si la conexión debe efectuarse utilizando SSL. |
+| MONGODB_REPLICA_SET | "None" | Configura el replica set de MongoDB. |
+| MONGODB_AUTH_SOURCE | "None" | Configura el auth source de MongoDB. |
+| MONGO_INITDB_ROOT_USERNAME | sa | Nombre de usuario administrador para el servidor de base de datos. |
+| MONGO_INITDB_ROOT_PASSWORD | 123456 | Contraseña para el usuario administrador para el servidor de base de datos. |
+| MONGO_NON_ROOT_USERNAME | authserveruser | Nombre de usuario de aplicación para el servidor de base de datos. |
+| MONGO_NON_ROOT_PASSWORD | 123456 | Contraseña de usuario de aplicación para el servidor de base de datos. |
+| MONGODB_DATABASE | auth-server-db | Nombre de base de datos inicial para el servidor de base de datos. |
+| MONGODB_LOG_DATABASE | auth-server-log | Nombre de base de datos de log inicial para el servidor de base de datos. |
+| MONGODB_DATA_DIR | /data/db | Directorio para almacenar las bases de datos en el servidor. |
+| MONDODB_LOG_DIR | /dev/null | Directorio para almacenar los logs del servidor. |
 
 El AuthServer contará además con un solo usuario administrador, generado con los siguientes datos:
 
