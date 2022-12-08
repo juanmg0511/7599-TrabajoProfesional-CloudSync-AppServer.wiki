@@ -40,4 +40,7 @@ En particular, se trata de la integración de Sign In with Google:
 | AVATAR_MAX_HEIGHT | 256 | Dimensiones para las imágenes de avatar: Alto, en píxeles. |
 | AVATAR_MAX_SIZE | 524288 | Dimensiones para las imágenes de avatar: Tamaño, en bytes. |
 | PAGE_MAX_SIZE | 100 | Tamaño máximo de pagina para la devolución de resultados. |
+| JWT_SECRET | "MINSjxVsRZ6QErNX74wBIUBmm62ExN5" | Secret para los token JWT. |
+| CORS_ALLOWED_ORIGINS | "*" | Origenes habilitados en CORS: Lista en formato CSV o "*" para habilitar cualquier origen. |
+| TALISMAN_FORCE_HTTPS | "False" | Configuracion de Talisman respecto a HTTPS. |
 | <b>GOOGLE_CLIENT_ID</b> | "*" | Client ID de Google, utilizado en la funcionalidad de <em>Sign in with Google</em>. |
