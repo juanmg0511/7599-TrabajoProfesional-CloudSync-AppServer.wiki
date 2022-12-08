@@ -34,8 +34,8 @@
 * [Log de eventos][dsg-svr-log2]
 * [Estadísticas][dsg-svr-sta]
 ### Bases de datos
-* [Collections][#]
-* [Tipos de documentos][#]
+* [Collections][dsg-db-ccl]
+* [Tipos de documentos][dsg-db-doc]
 ### Especificación OpenAPI 3.0
 * [Acceso a especificación][open-api]
 * [Swagger-UI][swagger-ui]
@@ -73,5 +73,7 @@
 [dsg-svr-log]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-aplicaci%C3%B3n)
 [dsg-svr-log2]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-eventos)
 [dsg-svr-sta]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Estad%C3%ADsticas)
+[dsg-db-ccl]: #
+[dsg-db-doc]: #
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
-[swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
+[swagger-ui]: https://fiuba-qa-7599-cs-auth-server.herokuapp.com/api/v1/swagger-ui/
