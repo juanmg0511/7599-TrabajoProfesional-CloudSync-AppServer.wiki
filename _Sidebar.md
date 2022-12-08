@@ -22,17 +22,17 @@
 * [Estructura del proyecto][arq-svr-str]
 ### Bases de datos
 * [Estructura][arq-bd-str]
-## Diseño
-### Servidor Flask
-* [API][#]
-* [Usuarios][#]
-* [Administradores][#]
-* [Sesiones][#]
-* [Sign In with Google][#]
-* [Password Recovery][#]
-* [Log de aplicación][#]
-* [Log de eventos][#]
-* [Estadísticas][#]
+## [Diseño][dsg]
+### [Servidor Flask][dsg-svr]
+* [API][dsg-svr-api]
+* [Usuarios][dsg-svr-usr]
+* [Administradores][dsg-svr-adm]
+* [Sesiones][dsg-svr-ses]
+* [Sign In with Google][dsg-svr-ggl]
+* [Password Recovery][dsg-svr-pwd]
+* [Log de aplicación][dsg-svr-log]
+* [Log de eventos][dsg-svr-log2]
+* [Estadísticas][dsg-svr-sta]
 ### Bases de datos
 * [Collections][#]
 * [Tipos de documentos][#]
@@ -62,5 +62,16 @@
 [arq-svr-cvg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(code-coverage)
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Servidor-Flask-(estructura-del-proyecto)
 [arq-bd-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Arquitectura:-Base-de-datos-(estructura)
+[dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o
+[dsg-svr]: #
+[dsg-svr-api]: #
+[dsg-svr-usr]: #
+[dsg-svr-adm]: #
+[dsg-svr-ses]: #
+[dsg-svr-ggl]: #
+[dsg-svr-pwd]: #
+[dsg-svr-log]: #
+[dsg-svr-log2]: #
+[dsg-svr-sta]: #
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
 [swagger-ui]: https://auth-qa.7599-fiuba-cs.net/api/v1/swagger-ui/
