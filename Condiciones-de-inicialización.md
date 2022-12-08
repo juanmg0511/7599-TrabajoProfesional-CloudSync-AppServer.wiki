@@ -18,6 +18,14 @@ Las variables en ​docker-compose.yml ​que controlan estos valores son:
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
 | aaa | aaa | aaa |
+| aaa | aaa | aaa |
+| aaa | aaa | aaa |
+| aaa | aaa | aaa |
+
+
+
+
+
 El AuthServer contará además con un solo usuario administrador, generado con los siguientes datos:
 
 ```
