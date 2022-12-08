@@ -60,3 +60,105 @@ Los usuarios que poseen “​**login_service​**” en true no utilizan el cam
 }
 ```
 
+### RequestLog:Request
+```
+```
+
+### RequestLog:Mail
+```
+{
+    "_id": ​"5ed9341f3531938e30928e32"​,
+    "log_type": ​"mail"​,
+    "request_date": ​"2022-06-04T17:49:19.289279"​,
+    "request_id": ​"2702e2c2-dcea-4b01-b50b-3992f1e1930b"​,
+    "api_version": ​"v1"​,
+    "username": ​"juan0511@yahoo.com"​,
+    "email": ​"juan0511@yahoo.com"​,
+    "recovery_key": ​"b6609e04-a68b-11ea-98ba-4627c31bbba5"​,
+    "mail_status": ​"Mail dispatched successfully."​,
+    "exception_message": ​null
+}
+```
+
+### RequestLog:Task
+```
+{
+    "_id": ​"5edad3171bb9b9aef97f9c3f"​,
+    "log_type": ​"task"​,
+    "request_date": ​"2022-06-05T23:19:51.353960"​,
+    "task_type": ​"prune expired sessions"​,
+    "api_version": ​"v1"​,
+    "pruned_sessions": ​0
+}
+```
+
+### Stats
+```
+{
+    "request_date:": "2022-12-08T21:11:36.261975",
+    "registered_users": 1000,
+    "registered_users_login_service": 274,
+    "registered_users_active": 248,
+    "registered_users_closed": 478,
+    "registered_adminusers": 5,
+    "registered_adminusers_active": 5,
+    "registered_adminusers_closed": 0,
+    "active_sessions": 1,
+    "active_recovery": 0,
+    "daily_stats": [
+        {
+            "_id": {
+                "$oid": "6391db3fa3e1beb0e278a406"
+            },
+            "date": "2022-12-08",
+            "recovery_requests": 0,
+            "requests_adminusers": 3,
+            "requests_error_400": 0,
+            "requests_error_401": 7,
+            "requests_error_404": 0,
+            "requests_error_405": 0,
+            "requests_error_500": 0,
+            "requests_error_503": 0,
+            "requests_number": 36,
+            "requests_per_minute": 0.025,
+            "requests_recovery": 0,
+            "requests_sessions": 16,
+            "requests_users": 1,
+            "response_time_avg": 1.5739500000000002,
+            "response_time_max": 2.916091,
+            "response_time_min": 0.231809,
+            "sessions_closed": 1,
+            "sessions_opened": 2,
+            "users_deleted": 0,
+            "users_new": 0
+        },
+        ...
+        {
+            "_id": {
+                "$oid": "63580b0984a85d2c4d5ab437"
+            },
+            "date": "2022-10-25",
+            "recovery_requests": 0,
+            "requests_adminusers": 0,
+            "requests_error_400": 0,
+            "requests_error_401": 0,
+            "requests_error_404": 0,
+            "requests_error_405": 0,
+            "requests_error_500": 0,
+            "requests_error_503": 0,
+            "requests_number": 20,
+            "requests_per_minute": 0.013888888888888888,
+            "requests_recovery": 0,
+            "requests_sessions": 15,
+            "requests_users": 0,
+            "response_time_avg": 2.1040985,
+            "response_time_max": 3.627243,
+            "response_time_min": 0.580954,
+            "sessions_closed": 0,
+            "sessions_opened": 2,
+            "users_deleted": 0,
+            "users_new": 0
+        }
+    ]
+}
+```
