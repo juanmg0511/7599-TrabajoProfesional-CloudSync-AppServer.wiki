@@ -2,7 +2,7 @@ A grandes rasgos, la arquitectura del AuthServer puede resumirse mediante el sig
 
 ![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/docs/CloudSync.AuthServer.v1.00.diagram.drawio.png "Esquema arquitectura AuthServer")
 
-Se cuenta con 2 _​deploy_ en la nube de Heroku, uno para staging y otro con fines productivos. Las URL de ambos son:
+Se cuenta con 2 _​deploy_ en la nube de Heroku, uno para qa y otro con fines productivos. Las URL de ambos son:
 
 __PR:__ https://fiuba-pr-7599-cs-auth-server.herokuapp.com/   
 __QA:__ https://fiuba-qa-7599-cs-auth-server.herokuapp.com/
