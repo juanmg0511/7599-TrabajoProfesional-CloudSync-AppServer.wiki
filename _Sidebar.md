@@ -77,5 +77,5 @@
 [dsg-svr-sta]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Estad%C3%ADsticas)
 [dsg-db-ccl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Bases-de-datos-(Collections)
 [dsg-db-doc]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki/Dise%C3%B1o:-Bases-de-datos-(Tipos-de-documentos)
-[open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.json
+[open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/blob/develop/openapi3_0/openapi3_0.yaml
 [swagger-ui]: https://fiuba-qa-7599-cs-auth-server.herokuapp.com/api/v1/swagger-ui/
