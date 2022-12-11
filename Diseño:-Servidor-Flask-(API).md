@@ -35,10 +35,16 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/recovery | POST | Abierto. | Pedido de recuperación de contraseña. |
 | /api/v1/recovery/\<username> | GET | Requiere admin. | Consulta de pedido de recuperación de contraseña. |
 | /api/v1/recovery/\<username> | POST | Abierto. | Reseteo de contraseña. |
-| /api/v1/gameprogress | GET | Requiere admin. | Reseteo de contraseña. |
-| /api/v1/gameprogress/\<id> | GET | Requiere admin. | Reseteo de contraseña. |
-| /api/v1/highscores | POST | Requiere admin. | Reseteo de contraseña. |
-| /api/v1/highscores/\<id> | POST | Requiere admin. | Reseteo de contraseña. |
+| /api/v1/gameprogress | GET | Requiere admin. | Listado de todos los registros de game progress. |
+| /api/v1/gameprogress | POST | Requiere admin. | Creación de registro de game progress. |
+| /api/v1/gameprogress/\<id> | GET | Requiere admin. | Consulta de registro de game progress. |
+| /api/v1/gameprogress/\<id> | PUT | Requiere admin. | Actualización de registro de game progress. |
+| /api/v1/gameprogress/\<id> | DELETE | Requiere admin. | Eliminación de registro de game progress. |
+| /api/v1/highscores | GET | Requiere admin. | Listado de todos los highscores. |
+| /api/v1/highscores | POST | Requiere admin. | Creación de highscore. |
+| /api/v1/highscores/\<id> | GET | Requiere admin. | Consulta de highscore. |
+| /api/v1/highscores/\<id> | POST | Requiere admin. | Actualización de highscore. |
+| /api/v1/highscores/\<id> | DELETE | Requiere admin. | Eliminación de highscore. |
 
 
 Finalmente, los path que incluyen ‘api’ se encuentran protegidos por una API key, es decir que para operar con ellos debe proporcionarse dicha clave en un header especial, X-ClientID. Si la clave es erronea o no está presente, el servidor devuelve un error HTTP 401, es decir NOT_AUTHORIZED.
