@@ -2,10 +2,7 @@ Estas configuraciones se realizarán sobre el siguiente archivo, localizado en e
 
 `docker-compose.yml`
 
-En la tabla expuesta a continuación pueden consultarse todos los valores configurables. Los resaltados en negrita no tienen valor asignado por default, por lo que se recomienda completarlos. En caso de que esto no se hiciera, el sistema mostrará los ​WARNINGS correspondientes en los logs y no podrá utilizarse la funcionalidad asociada.
-
-En particular, se trata de la integración de Sign In with Google:
-- Si el client ID de Google no es correcto o está vacío, el login de usuarios que utilicen el servicio de Sign In with Google siempre devolverá código 401.
+En la tabla expuesta a continuación pueden consultarse todos los valores configurables.
 
 | Clave | Valor default | Descripción |
 | --- | --- | --- |
