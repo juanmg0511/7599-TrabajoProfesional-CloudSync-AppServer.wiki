@@ -25,15 +25,15 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/users/\<username>/highscores | POST | Mismo usuario. | Nuevo highscore del usuario. |
 | /api/v1/users/\<username>/highscores | DELETE | Mismo usuario. | Eliminar todos los highscores del usuario. |
 | /api/v1/adminusers | GET | Admin. | Listado de todos los usuarios administradores. |
-| /api/v1/adminusers | POST | Admin | Registro. |
+| /api/v1/adminusers | POST | Admin. | Registro. |
 | /api/v1/adminusers/\<username> | GET | Admin. | Consulta de perfil. |
 | /api/v1/adminusers/\<username> | PUT | Admin. | Actualización de perfil. |
 | /api/v1/adminusers/\<username> | PATCH | Admin. | Actualización de contraseña. |
 | /api/v1/adminusers/\<username> | DELETE | Admin. | Cierre de cuenta. |
 | /api/v1/adminusers/\<username>/sessions | GET | Admin. | Estado de conexión. |
-| /api/v1/sessions | GET | Admin | Listado de sesiones. |
-| /api/v1/sessions | POST | Abierto | Inicio de sesión. |
-| /api/v1/sessions | DELETE | Admin | Cierre de todas las sesiones, menos la pasada por parámetro. |
+| /api/v1/sessions | GET | Admin. | Listado de sesiones. |
+| /api/v1/sessions | POST | Abierto. | Inicio de sesión. |
+| /api/v1/sessions | DELETE | Admin. | Cierre de todas las sesiones, menos la pasada por parámetro. |
 | /api/v1/sessions/\<session-token> | GET | Misma sesión. | Chequeo de sesión. |
 | /api/v1/sessions/\<session-token> | DELETE | Misma sesión. | Cierre de sesión. |
 | /api/v1/recovery | GET | Admin. | Listado de todos los pedidos de recuperación de contraseña. |
@@ -44,7 +44,7 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/gameprogress | POST | Admin. | Creación de registro de game progress. |
 | /api/v1/gameprogress/\<id> | GET | Admin. | Consulta de registro de game progress. |
 | /api/v1/gameprogress/\<id> | PUT | Admin. | Actualización de registro de game progress. |
-| /api/v1/gameprogress/\<id> | DELETE | Requiere admin. | Eliminación de registro de game progress. |
+| /api/v1/gameprogress/\<id> | DELETE | Admin. | Eliminación de registro de game progress. |
 | /api/v1/highscores | GET | Token válido. | Listado de todos los highscores. |
 | /api/v1/highscores | POST | Admin. | Creación de highscore. |
 | /api/v1/highscores/\<id> | GET | Admin. | Consulta de highscore. |
