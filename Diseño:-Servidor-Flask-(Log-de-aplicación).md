@@ -4,3 +4,6 @@ Se intentó hacer los logs lo más descriptivos posible, incluyendo abundante in
 
 Se pueden pedir los logs a Heroku mediante el comando (el ejemplo es para el ambiente productivo, su uso en QA es análogo):  
 `heroku logs -a fiuba-pr-7599-cs-app-server`
+
+En Heroku, se intaló el _plugin_ Papertrail, en su free tier, que incluye funcionalidad muy completa para el manejo de los logs de Aplicación. Se puede consutar sobre esta herramienta en:  
+https://www.papertrail.com
