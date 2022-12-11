@@ -3,34 +3,29 @@ Se presenta a continuación ejemplos para cada tipo de documento utilizado, se p
 ### Gameprogress
 ```
 {
-    "username": ​"JuanManuel"​,
-    "first_name": ​"Juan Manuel"​,
-    "last_name": ​"Gonzalez"​,
-    "password": ​"*"​,
-    "contact": {
-        "email": ​"juan@example.com"​,
-        "phone": ​"+54 11 5555 5555" },
-    "avatar": {
-        "isUrl": ​true,
-        "data": ​"http://www.google.com/" },
-    "login_service": ​false​,
-    "account_closed": ​false​,
-    "date_created": ​"2022-05-09T22:16:05.458187"​,
-    "date_updated": ​null
+    "id": "63541915a863ecd618e6f54f",
+    "username": "zheffernon4j",
+    "next_level": 10,
+    "difficulty_level": 7,
+    "time_elapsed": "40:40:40.000",
+    "gold_collected": 98937,
+    "date_created": "2022-03-05T03:53:25.000000",
+    "date_updated": "2022-05-17T06:50:45.000000"
 }
 ```
 
 ### Highscore
 ```
 {
-    "username": ​"JuanManuelAdmin"​,
-    "first_name": ​"Juan Manuel"​,
-    "last_name": ​"Gonzalez"​,
-    "password": ​"*"​,
-    "email": ​"juan@example.com"​,
-    "account_closed": ​false​,
-    "date_created": ​"2022-05-09T22:16:05.458187"​, 
-    "date_updated": ​null
+    "id": "63541a5ea863ecd618e75556",
+    "username": "zsouthward7y",
+    "achieved_level": 1,
+    "difficulty_level": 3,
+    "time_elapsed": "45:45:45.000",
+    "gold_collected": 69301,
+    "high_score": 41893537,
+    "date_created": "2021-12-15T18:32:22.000000",
+    "date_updated": "2022-09-20T01:07:52.000000"
 }
 ```
 
@@ -40,7 +35,7 @@ Se presenta a continuación ejemplos para cada tipo de documento utilizado, se p
     "_id": "6396279687cc14e9c665e664",
     "log_type": "request",
     "request_date": "2022-12-11T18:55:18.540924",
-    "request_id": "*",
+    "request_id": "dd8e8602-aecf-49f4-8980-699c78bac1ea",
     "remote_ip": "181.84.175.177",
     "host": "fiuba-qa-7599-cs-app-server.herokuapp.com",
     "api_version": "v1",
@@ -59,7 +54,7 @@ Se presenta a continuación ejemplos para cada tipo de documento utilizado, se p
         "Cache-Control": "no-cache",
         "Postman-Token": "0bd0942d-306c-4d0c-81d0-ca52b615352e",
         "Accept-Encoding": "gzip, deflate, br",
-        "X-Request-Id": "*",
+        "X-Request-Id": "dd8e8602-aecf-49f4-8980-699c78bac1ea",
         "X-Forwarded-For": "181.84.175.177",
         "X-Forwarded-Proto": "https",
         "X-Forwarded-Port": "443",
