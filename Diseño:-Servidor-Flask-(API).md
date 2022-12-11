@@ -51,5 +51,10 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/highscores/\<id> | POST | Requiere admin. | Actualización de highscore. |
 | /api/v1/highscores/\<id> | DELETE | Requiere admin. | Eliminación de highscore. |
 
+Finalmente, en la columna **seguridad** pueden verse las restricciones sobre cada endpoint. Se listan aquí debajo, junto con una breve descripción (en orden de restricción creciente), a modo de referencia. El detalle se podrá consultar en la sección blah:
 
-Finalmente, los path que incluyen ‘api’ se encuentran protegidos por una API key, es decir que para operar con ellos debe proporcionarse dicha clave en un header especial, X-ClientID. Si la clave es erronea o no está presente, el servidor devuelve un error HTTP 401, es decir NOT_AUTHORIZED.
+- **Abierto**: El endpoint no tiene seguridad.
+- **Token válido**: Se requiere un token válido (no importa el peril) para poder utilizar este endpoint.
+- **Mismo usuario**: Sólo el usuario del path de consulta (o un admin) puede utilizar este endpoint.  
+- **Misma sesión**: Sólo el usuario dueño de la sesión de la consulta (o un admin) puede utilizar este endpoint.
+- **Requiere admin**: Sólo los usuarios administradores podrán utilizar los servicios de estos endpoints.
