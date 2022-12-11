@@ -51,7 +51,7 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/highscores/\<id> | POST | Admin. | Actualización de highscore. |
 | /api/v1/highscores/\<id> | DELETE | Admin. | Eliminación de highscore. |
 
-Finalmente, en la columna **seguridad** pueden verse las restricciones sobre cada endpoint. Se listan aquí debajo, junto con una breve descripción (en orden de restricción creciente), a modo de referencia. El detalle se podrá consultar en la sección blah:
+Finalmente, en la columna **seguridad** pueden verse las restricciones sobre cada endpoint. Se listan aquí debajo, junto con una breve descripción (en orden de restricción creciente), a modo de referencia. El detalle se podrá consultar en la sección [[Roles y Permisos|Diseño:-Servidor-Flask-(Roles-y-Permisos)]] de esta wiki:
 
 - **Abierto**: El endpoint no tiene seguridad.
 - **Token válido**: Se requiere un token válido (no importa el peril) para poder utilizar este endpoint.
