@@ -74,7 +74,7 @@ Se presenta a continuación ejemplos para cada tipo de documento utilizado, se p
 }
 ```
 
-Como se observa, en caso de haber valores sensibles en los request, como "**X-Client-Id**" y "**password**", estos son *maskeados* antes de logearlos.
+En caso de haber valores sensibles en los request, como "**X-Client-Id**" y "**password**", estos son *maskeados* antes de logearlos.
 
 ### RequestLog:Task
 ```
