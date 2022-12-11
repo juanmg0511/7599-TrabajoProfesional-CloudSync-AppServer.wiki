@@ -18,7 +18,12 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/users/\<username>/avatar | GET | Token válido. | Consulta del avatar del usuario. |
 | /api/v1/users/\<username>/exists | GET | Abierto. | Validación de existencia de usuario o email. |
 | /api/v1/users/\<username>/sessions | GET | Requiere admin. | Estado de conexión. |
-| | | | | |
+| /api/v1/users/\<username>/gameprogress | GET | Mismo usuario. | Recuperar partida del usuario. |
+| /api/v1/users/\<username>/gameprogress | PUT | Mismo usuario. | Guardar partida del usuario. |
+| /api/v1/users/\<username>/gameprogress | DELETE | Mismo usuario. | Eliminar partida del usuario. |
+| /api/v1/users/\<username>/highscores | GET | Requiere admin. | Consultar highscore del usuario. |
+| /api/v1/users/\<username>/highscores | POST | Requiere admin. | Nuevo highscore del usuario. |
+| /api/v1/users/\<username>/highscores | DELETE | Requiere admin. | Eliminar todos los highscores del usuario. |
 | /api/v1/adminusers | GET | Requiere admin. | Listado de todos los usuarios administradores. |
 | /api/v1/adminusers | POST | Requiere admin | Registro. |
 | /api/v1/adminusers/\<username> | GET | Requiere admin. | Consulta de perfil. |
@@ -40,7 +45,7 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | /api/v1/gameprogress/\<id> | GET | Requiere admin. | Consulta de registro de game progress. |
 | /api/v1/gameprogress/\<id> | PUT | Requiere admin. | Actualización de registro de game progress. |
 | /api/v1/gameprogress/\<id> | DELETE | Requiere admin. | Eliminación de registro de game progress. |
-| /api/v1/highscores | GET | Requiere admin. | Listado de todos los highscores. |
+| /api/v1/highscores | GET | Token válido. | Listado de todos los highscores. |
 | /api/v1/highscores | POST | Requiere admin. | Creación de highscore. |
 | /api/v1/highscores/\<id> | GET | Requiere admin. | Consulta de highscore. |
 | /api/v1/highscores/\<id> | POST | Requiere admin. | Actualización de highscore. |
