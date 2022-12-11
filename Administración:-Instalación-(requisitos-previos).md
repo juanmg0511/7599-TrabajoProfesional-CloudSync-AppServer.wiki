@@ -1,4 +1,4 @@
-Para poder comenzar, se necesitará navegar al repositorio de GitHub donde se encuentra disponible el código fuente: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer
+Para poder comenzar, se necesitará navegar al repositorio de GitHub donde se encuentra disponible el código fuente: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer
 
 
 Los requisitos previos para el ​**deploy**​ son los siguientes:
@@ -6,12 +6,9 @@ Los requisitos previos para el ​**deploy**​ son los siguientes:
     1. Docker engine v19.03.08 o superior.
     2. Compose v1.25.5 o superior.
     3. No es necesario estar registrado en Docker.
-2. Acceso a un servidor SMTP, si se desea habilitar la funcionalidad de envío de correos.
-3. Un set de “Oauth Credentials” para Web Application de Google, si se desea utilizar la funcionalidad de ​Login with Google.​
-4. Si se desean hacer pruebas, deberá contarse con un cliente REST como Postman, Advanced Rest Client (ARC), o alguna otra forma de realizar ​requests​ sobre el servidor.
+2. Si se desean hacer pruebas, deberá contarse con un cliente REST como Postman, Advanced Rest Client (ARC), o alguna otra forma de realizar ​requests​ sobre el servidor.
 
-**Nota​**: no existe un requerimiento fuerte de hardware o de sistema operativo, estos se ven
-satisfechos junto a Docker.
+**Nota​**: no existe un requerimiento fuerte de hardware o de sistema operativo, estos se ven satisfechos junto a Docker.
 
 
 Los requisitos para generar los ​**distributables**​ mediante ​setuptools​ son:
