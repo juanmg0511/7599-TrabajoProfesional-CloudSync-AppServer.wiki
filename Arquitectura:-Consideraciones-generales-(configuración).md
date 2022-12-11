@@ -1,5 +1,5 @@
-El Auth server se diseñó para ser altamente configurable, a fin de poder realizar migraciones o pasajes entre ambientes en una forma sencilla. Basta con definir una serie de variables de entorno para setear todos los valores configurables. Asimismo, esto permite setear distintos valores para cada ambiente, lo que facilita tareas de desarrollo y ​debug.​
+El AppServer se diseñó para ser altamente configurable, a fin de poder realizar migraciones o pasajes entre ambientes en una forma sencilla. Basta con definir una serie de variables de entorno para setear todos los valores configurables. Asimismo, esto permite setear distintos valores para cada ambiente, lo que facilita tareas de desarrollo y ​debug.​
 
-Para evitar errores innecesarios, la mayoría de estos parámetros tienen definidos valores default en el código. Si se utiliza algunos de estos valores, como por ejemplo la ​API Key​, el log mostrará un mensaje WARNING al momento de iniciar el servidor, a fin de alertar al administrador.
+Para evitar errores innecesarios, la mayoría de estos parámetros tienen definidos valores default en el código. Si se utiliza algunos de estos valores, el log mostrará un mensaje WARNING al momento de iniciar el servidor, a fin de alertar al administrador.
 
 Puede consultarse el listado completo de configuraciones posibles en la sub-sección de [[configuración|Administración:-Configuración]] de la sección de [[administración|Administración]] de esta wiki.
