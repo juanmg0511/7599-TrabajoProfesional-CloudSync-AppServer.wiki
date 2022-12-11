@@ -9,22 +9,31 @@ Los endpoints disponibles que proveen los servicios básicos son:
 | Path | Verbo | Seguridad | Servicio |
 | --- | --- | --- | --- |
 | /status | GET | Abierto. | Estado del front-end y bases de datos. |
+| /api/v1/users | GET | Requiere admin. | Listado de todos los usuarios. |
 | /api/v1/users | POST | Abierto. | Registro. |
 | /api/v1/users/\<username> | GET | Token válido. | Consulta de perfil. |
 | /api/v1/users/\<username> | PUT | Mismo usuario. | Actualización de perfil. |
 | /api/v1/users/\<username> | PATCH | Mismo usuario. | Actualización de avatar y de contraseña. |
 | /api/v1/users/\<username> | DELETE | Mismo usuario. | Cierre de cuenta. |
+| /api/v1/users/\<username>/avatar | GET | Token válido. | Consulta del avatar del usuario. |
+| /api/v1/users/\<username>/exists | GET | Abierto. | Validación de existencia de usuario o email. |
 | /api/v1/users/\<username>/sessions | GET | Requiere admin. | Estado de conexión. |
+| | | | | |
+| /api/v1/adminusers | GET | Requiere admin. | Listado de todos los usuarios administradores. |
 | /api/v1/adminusers | POST | Requiere admin | Registro. |
 | /api/v1/adminusers/\<username> | GET | Requiere admin. | Consulta de perfil. |
 | /api/v1/adminusers/\<username> | PUT | Requiere admin. | Actualización de perfil. |
 | /api/v1/adminusers/\<username> | PATCH | Requiere admin. | Actualización de contraseña. |
 | /api/v1/adminusers/\<username> | DELETE | Requiere admin. | Cierre de cuenta. |
 | /api/v1/adminusers/\<username>/sessions | GET | Requiere admin. | Estado de conexión. |
+| /api/v1/sessions | GET | Requiere admin | Listado de sesiones. |
 | /api/v1/sessions | POST | Abierto | Inicio de sesión. |
+| /api/v1/sessions | DELETE | Requiere admin | Cierre de todas las sesiones, menos la pasada por parámetro. |
 | /api/v1/sessions/\<session-token> | GET | Misma sesión. | Chequeo de sesión. |
 | /api/v1/sessions/\<session-token> | DELETE | Misma sesión. | Cierre de sesión. |
+| /api/v1/recovery | GET | Requiere admin. | Listado de todos los pedidos de recuperación de contraseña. |
 | /api/v1/recovery | POST | Abierto. | Pedido de recuperación de contraseña. |
+| /api/v1/recovery/\<username> | GET | Requiere admin. | Consulta de pedido de recuperación de contraseña. |
 | /api/v1/recovery/\<username> | POST | Abierto. | Reseteo de contraseña. |
 | /api/v1/gameprogress | GET | Requiere admin. | Reseteo de contraseña. |
 | /api/v1/gameprogress/\<id> | GET | Requiere admin. | Reseteo de contraseña. |
