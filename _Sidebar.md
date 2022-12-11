@@ -25,11 +25,11 @@
 ## [Diseño][dsg]
 ### [Servidor Flask][dsg-svr]
 * [API][dsg-svr-api]
-* [Usuarios][dsg-svr-usr]
-* [Administradores][dsg-svr-adm]
+* [Game Progress][dsg-svr-sgp]
+* [Highscores][dsg-svr-hsc]
+* [Relay de AuthServer][dsg-svr-asr]
 * [Sesiones][dsg-svr-ses]
-* [Sign In with Google][dsg-svr-ggl]
-* [Password Recovery][dsg-svr-pwd]
+* [Roles y Permisos][dsg-svr-rap]
 * [Scheduled Tasks][dsg-svr-tsk]
 * [Log de aplicación][dsg-svr-log]
 * [Log de eventos][dsg-svr-log2]
@@ -66,11 +66,11 @@
 [dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o
 [dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask
 [dsg-svr-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(API)
-[dsg-svr-usr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Usuarios)
-[dsg-svr-adm]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Administradores)
+[dsg-svr-sgp]: #
+[dsg-svr-hsc]: #
+[dsg-svr-asr]: #
 [dsg-svr-ses]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Sesiones)
-[dsg-svr-ggl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Sign-In-with-Google)
-[dsg-svr-pwd]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Password-Recovery)
+[dsg-svr-rap]: #
 [dsg-svr-tsk]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Scheduled-tasks)
 [dsg-svr-log]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-aplicaci%C3%B3n)
 [dsg-svr-log2]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-eventos)
