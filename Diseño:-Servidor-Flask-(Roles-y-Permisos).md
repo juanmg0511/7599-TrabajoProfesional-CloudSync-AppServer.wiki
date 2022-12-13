@@ -1,11 +1,11 @@
 A
 
-| A | B | C |
-| --- | --- | --- |
-| Abierto | B | C |
-| Token válido | B | C |
-| Mismo usuario | B | C |
-| Misma sesión| B | C |
-| Administrador | B | C |
+| Nivel de permisos | Descripción |
+| --- | --- |
+| Abierto | B |
+| Token válido | B |
+| Mismo usuario | B |
+| Misma sesión| B |
+| Administrador | B |
 
-B
+C
