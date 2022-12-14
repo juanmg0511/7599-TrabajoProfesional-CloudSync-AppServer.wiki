@@ -66,3 +66,9 @@ Para los otros niveles de permisos definidos, se cuenta con decoradores similare
 | deny_user_role | Sólo permite a los administradores utilizar el endpoint. |
 | check_own_session | Sólo permite utilizar el endpoint si el usuario está operando sobre sus propios registros. |
 | limit_own_user_role | Sólo permite utilizar el endpoint si el usuario está operando sobre la sesión que originó el request. |
+
+En caso que un usuario intente operar sobre endpoint con nivel de permisos **mismo usuario** o **misma sesión** sin los permisos adecuados, se generará un mensaje de log con nivel WARNING en el servidor, como se muestra a continuación:
+
+```
+User "JuanManuel" is trying to access a restricted endpoint! Please check the request log for details.
+```
