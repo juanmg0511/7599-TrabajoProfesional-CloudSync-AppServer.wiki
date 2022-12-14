@@ -70,5 +70,5 @@ Para los otros niveles de permisos definidos, se cuenta con decoradores similare
 En caso que un usuario intente operar sobre endpoint con nivel de permisos **mismo usuario** o **misma sesión** sin los permisos adecuados, se generará un mensaje de log con nivel WARNING en el servidor, como se muestra a continuación:
 
 ```
-app-server-flask    | [2022-12-11 18:25:41 +0000] [1] [WARNING] User "JuanManuel" is trying to access a restricted endpoint! Please check the request log for details.
+User "JuanManuel" is trying to access a restricted endpoint! Please check the request log for details.
 ```
