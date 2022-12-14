@@ -53,7 +53,6 @@ Para implementar esta funcionalidad en el AppServer se utilizó el patrón de di
     def get(self):
     
     (...)
-    
 ```
 
 En este caso, tenemos tres decoradores. El primero se encarga de loguear el request id, y está presente en todos los endpoints. El segundo, *check_token*, es el encargado de validar la sesión del request contra el AuthServer, y devolver el código 401 en caso de que esta operación falle. Todos los endpoints con nivel de permisos *token válido* o superior deberán incluir este decorador.
