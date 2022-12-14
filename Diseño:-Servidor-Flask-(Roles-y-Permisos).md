@@ -57,7 +57,7 @@ Para implementar esta funcionalidad en el AppServer se utilizó el patrón de di
 
 En este caso, tenemos tres decoradores. El primero se encarga de loguear el request id, y está presente en todos los endpoints. El segundo, **check_token**, es el encargado de validar la sesión del request contra el AuthServer, y devolver el código 401 en caso de que esta operación falle. Todos los endpoints con nivel de permisos **token válido** o superior deberán incluir este decorador.
 
-Luego sigue la identificación del chequeo del nivel de permisos. En este caso se ve el decorador **deny_user_role**, que sencillamente denega el acceso, devolviendo un código 401 si el rol del usuario no es administrador. Dado que el rol coincide con el nivel de permisos, no hace falta más.
+Luego sigue la identificación del rol y el chequeo del nivel de permisos. En este caso se ve el decorador **deny_user_role**, que sencillamente denega el acceso, devolviendo un código 401 si el rol del usuario no es administrador. Dado que el rol coincide con el nivel de permisos, no hace falta más.
 
 Para los otros niveles de permisos definidos, se cuenta con decoradores similares, que se presentan en la tabla expuesta a continuación:
 
