@@ -43,4 +43,27 @@ El nivel de **Administrador** tiene todas las capacidades de los niveles más re
 
 ### Implementación
 
-X
+Para implementar esta funcionalidad en el AppServer se utilizó el patrón de diseño **decorator**. De esta forma, los métodos que definien los endpoints del servidor están precedidos por una serie de funciones que definen qué chequeos deben realizarse. A modo de ejemplo, se muestra el listado paginado de usuarios:
+
+```
+    # verbo GET - listar usuarios
+    @helpers.log_reqId
+    @helpers.check_token
+    @helpers.deny_user_role
+    def get(self):
+    
+    (...)
+    
+```
+
+En este caso, tenemos tres decoradores. El primero se encarga de loguear el request id, y está presente en todos los endpoints. El segundo, *check_token*, es el encargado de validar la sesión del request contra el AuthServer, y devolver el código 401 en caso de que esta operación falle. Todos los endpoints con nivel de permisos *token válido* o superior deberán incluir este decorador.
+
+Luego sigue la identificación del chequeo del nivel de permisos. En este caso se ve el decorador *deny_user_role*, que sencillamente denega el acceso, devolviendo un código 401 si el rol del usuario no es administrador. Dado que el rol coincide con el nivel de permisos, no hace falta más.
+
+Para los otros niveles de permisos definidos, se cuenta con decoradores similares, que se presentan en la tabla expuesta a continuación:
+
+| Decorador | Descripción |
+| --- | --- |
+| deny_user_role | Sólo permite a los administradores utilizar el endpoint. |
+| check_own_session | Sólo permite utilizar el endpoint si el usuario está operando sobre sus propios registros. |
+| limit_own_user_role | Sólo permite utilizar el endpoint si el usuario está operando sobre la sesión que originó el request. |
