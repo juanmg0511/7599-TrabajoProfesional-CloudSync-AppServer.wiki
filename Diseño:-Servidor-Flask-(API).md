@@ -6,7 +6,7 @@ Por otro lado, se diseñó una respuesta JSON unificada y consistente para error
 
 Los endpoints disponibles que proveen los servicios básicos son:
 
-| Path | Verbo | Seguridad | Implementado en | Servicio |
+| Path | Verbo | Seguridad | Implementación | Servicio |
 | --- | --- | --- | --- | --- |
 | /status | GET | Abierto. | AppServer | Estado del front-end y bases de datos. |
 | /api/v1/users | GET | Admin. | AuthServer | Listado de todos los usuarios. |
