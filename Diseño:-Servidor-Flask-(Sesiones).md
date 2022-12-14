@@ -1,6 +1,6 @@
 Si bien es el AuthServer el encargado de gestionar la creación y verificación de las sesiones en la plataforma, el AppServer cumple un rol fundamental en su implementación y uso, dada su condición de *frontend* de cara a los clientes. De esta manera, será el AppServer el responsable de entregar los *session token* a los clientes (tanto el juego como la web de administración) y de recibir todas las operaciones relativas al manejo de sesiones.
 
-En la imagen de abajo se puede ver una representación del proceso de *login* exitoso. En este caso, dado que se trata de un endpoint abierto, es decir sin seguridad, el AppServer simplemente hace de relay entre el cliente y el AuthServer:
+En la imagen de abajo se puede ver una representación del proceso de *login* exitoso. En este caso, dado que se trata de un endpoint abierto, es decir sin seguridad, el AppServer simplemente hace de *relay* entre el cliente y el AuthServer:
 
 ![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/docs/CloudSync.AppServer.Flows.v1.00.diagram-Flow.login-exitoso.drawio.png "Flow login exitoso")
 
