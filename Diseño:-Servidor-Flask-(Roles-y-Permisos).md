@@ -46,13 +46,13 @@ El nivel de **Administrador** tiene todas las capacidades de los niveles más re
 Para implementar esta funcionalidad en el AppServer se utilizó el patrón de diseño **decorator**. De esta forma, los métodos que definien los endpoints del servidor están precedidos por una serie de funciones que definen qué chequeos deben realizarse. A modo de ejemplo, se muestra el listado paginado de usuarios:
 
 ```
-    # verbo GET - listar usuarios
-    @helpers.log_reqId
-    @helpers.check_token
-    @helpers.deny_user_role
-    def get(self):
-    
-    (...)
+# verbo GET - listar usuarios
+@helpers.log_reqId
+@helpers.check_token
+@helpers.deny_user_role
+def get(self):
+
+(...)
 ```
 
 En este caso, tenemos tres decoradores. El primero se encarga de loguear el request id, y está presente en todos los endpoints. El segundo, **check_token**, es el encargado de validar la sesión del request contra el AuthServer, y devolver el código 401 en caso de que esta operación falle. Todos los endpoints con nivel de permisos **token válido** o superior deberán incluir este decorador.
