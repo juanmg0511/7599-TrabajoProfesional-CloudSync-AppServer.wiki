@@ -4,7 +4,7 @@ En la imagen de abajo se puede ver una representación del proceso de *login* ex
 
 ![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/docs/CloudSync.AppServer.Flows.v1.00.diagram-Flow.login-exitoso.drawio.png "Flow login exitoso")
 
-Dado que el AuthServer se encuentra asegurado mediante una API Key, pero en realidad de cara a los consumidores se cuenta con un esquema de seguridad mucho más complejo, el AppServer tiene como responsabilidad adicional implementar el esquema de seguridad, validar las sesiones contra el AuthServer y verificar el nivel de permisos de los usuarios en cada llamada.
+Dado que el AuthServer se encuentra protegido mediante una API Key, pero en realidad de cara a los consumidores se cuenta con un esquema de seguridad mucho más complejo, el AppServer tiene como responsabilidad adicional implementar el esquema de seguridad, validar las sesiones contra el AuthServer y verificar el nivel de permisos de los usuarios en cada llamada.
 
 En la imagen de abajo se tiene una representación gráfica de este último caso, para una consulta realizada sobre un endpoint protegido, con resultado exitoso:
 
