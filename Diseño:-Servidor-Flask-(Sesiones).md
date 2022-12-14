@@ -10,4 +10,4 @@ En la imagen de abajo se tiene una representación gráfica de este último caso
 
 ![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/docs/CloudSync.AppServer.Flows.v1.00.diagram-Flow.endpoint.protegido-exitoso.drawio.png "Flow request endpoint protegido exitoso")
 
-Como se aclara en el gráfico, la necesidad de volver a comunicarse con el AuthServer luego del chequeo de sesión dependerá de dónde se encuentre la implementación de la operación pedida por el cliente.
+Como se aclara en el gráfico, la necesidad de volver a comunicarse con el AuthServer luego del chequeo de permisos dependerá de dónde se encuentre la implementación de la operación pedida por el cliente.
